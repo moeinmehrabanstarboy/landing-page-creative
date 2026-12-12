@@ -1,8 +1,7 @@
-@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
 :root{--ink:#38251f;--muted:#876b5c;--paper:#fbf4e9;--coral:#e65b3f;--orange:#f4a261;--yellow:#f6cb72;--line:#e7d8c8}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:'Vazirmatn',Tahoma,sans-serif;line-height:1.8}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.8}
 a{color:inherit;text-decoration:none}
 .wrap{width:min(1180px,calc(100% - 54px));margin-inline:auto}
 .skip-link{position:absolute;top:-60px;right:20px;background:#fff;padding:10px 15px;z-index:9}.skip-link:focus{top:10px}
